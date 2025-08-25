@@ -11,14 +11,14 @@ llm:
   prompt_style: "llama3"
 
 llamacpp:
-  llm_hf_repo_id: lmstudio-community/Meta-Llama-3.1-8B-Instruct-GGUF
-  llm_hf_model_file: Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf
+  llm_hf_repo_id: local
+  llm_hf_model_file: models/Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf
 
 embedding:
   mode: huggingface
 
 huggingface:
-  embedding_hf_model_name: nomic-ai/nomic-embed-text-v1.5
+  embedding_hf_model_name: models/nomic-embed-text-v1.5.gguf
 
 vectorstore:
   database: qdrant
